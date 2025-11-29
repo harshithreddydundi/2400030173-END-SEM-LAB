@@ -1,20 +1,35 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+﻿# Food Redistribution Platform
 
-# Run and deploy your AI Studio app
+This project develops a digital platform to track, reduce, and efficiently manage food wastage. It connects food donors with recipient organizations to ensure surplus food reaches people in need. The system enables admins to manage data and operations while supporting smooth coordination.
 
-This contains everything you need to run your app locally.
+A data analyst module provides insights on food waste trends for better decision-making. Overall, the platform enhances food security through technology-driven food redistribution.
 
-View your app in AI Studio: https://ai.studio/apps/temp/1
+## Features
+- Donor and recipient registration
+- Admin dashboard for operations and data management
+- Real-time matching of surplus food to nearby recipient organizations
+- Analytics and reporting to track food waste trends
+
+## Tech Stack
+- Frontend: React + Vite (TypeScript)
+- Backend: (To be implemented)
+- Database: (To be implemented)
 
 ## Run Locally
-
-**Prerequisites:**  Node.js
-
+**Prerequisites:** Node.js
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```
+npm install
+```
+2. Start the development server:
+```
+npm run dev
+```
+3. Open the app at `http://localhost:5173`
+
+## Contributing
+Contributions are welcome. Please fork the repo, create a feature branch, and open a PR.
+
+## License
+Add desired license
